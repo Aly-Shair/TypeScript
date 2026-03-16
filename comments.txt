@@ -1,0 +1,22 @@
+4. How to setup Typescript in project
+    command: npm init -y
+    command: npm i -D typescript
+    command: npx tsc --init
+    command: npx tsc // to build dist
+    command: node dist/index.js // to run index file in dist
+    create src folder
+    create dist folder // for distribution files after emmiter
+    https://www.typescriptlang.org/play/ // typescript playground see "tsconfig" tab
+
+5. Type Annotations and Inference in TypeScript
+6. Understanding Unions & Any
+7. Type Narrowing & Type Guards
+    - any vs unknown
+    - any jo bhi type ho i don't care 
+    - unknown matlab abhi koi type nahi assign karnay se pahley bata dena
+15. 
+    if types not ship with installation
+    npm i some-lib
+    npm i -D @types/some-lib
+    if not then go to
+        some-lib.d.ts
